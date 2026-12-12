@@ -9,6 +9,8 @@ Cercetare juridică românească pentru avocați, direct în Claude: jurispruden
 
 ## Folosire
 
+În Claude Code: `/plugin install legal-ai --marketplace viktorardelean/legal-ai-plugins`
+
 După instalare, cere în orice conversație, de exemplu: „caută jurisprudență privind clauzele abuzive în contractele de credit” sau „citește articolul 1271 din Codul civil”.
 
 ## Date
