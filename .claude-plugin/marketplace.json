@@ -1,0 +1,17 @@
+{
+  "name": "legal-ai",
+  "owner": {
+    "name": "Viktor Ardelean"
+  },
+  "metadata": {
+    "description": "Legal AI pentru avocați: cercetare în jurisprudența și legislația românească."
+  },
+  "plugins": [
+    {
+      "name": "legal-ai",
+      "source": "./plugins/legal-ai",
+      "description": "Conectorul legal-ai și metoda de cercetare juridică (jurisprudență, decizii CNSC, legislație românească).",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "legal-ai",
+  "displayName": "Legal AI",
+  "version": "0.1.0",
+  "description": "Cercetare juridică românească pentru avocați: jurisprudență, decizii CNSC și legislație, cu conectorul legal-ai și metoda de lucru care citează hotărârile exact.",
+  "author": {
+    "name": "Viktor Ardelean"
+  },
+  "license": "UNLICENSED"
+}
