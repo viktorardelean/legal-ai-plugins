@@ -12,7 +12,3 @@ Cercetare juridică românească pentru avocați, direct în Claude: jurispruden
 În Claude Code: `/plugin install legal-ai --marketplace viktorardelean/legal-ai-plugins`
 
 După instalare, cere în orice conversație, de exemplu: „caută jurisprudență privind clauzele abuzive în contractele de credit” sau „citește articolul 1271 din Codul civil”.
-
-## Date
-
-Întrebările și numerele de hotărâri ajung la serverul legal-ai (AWS eu-central-1). Serverul păstrează doar numărul de utilizări, 90 de zile.
