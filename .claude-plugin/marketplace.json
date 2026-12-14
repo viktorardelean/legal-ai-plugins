@@ -11,7 +11,7 @@
       "name": "legal-ai",
       "source": "./plugins/legal-ai",
       "description": "Conectorul legal-ai și metoda de cercetare juridică (jurisprudență, decizii CNSC, legislație românească).",
-      "version": "0.1.3"
+      "version": "0.1.4"
     }
   ]
 }
